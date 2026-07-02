@@ -1,0 +1,31 @@
+
+.about{
+  margin-top: 70px;
+  display: flex;
+  align-items: center;
+}
+
+.about__content{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-left: 30px;
+  margin-top: 50px;
+}
+
+.about__avatars{
+  display: flex;
+  gap:30px;
+}
+
+@media (max-width: 768px) {
+  .about{
+    align-items: flex-start;
+    flex-direction: column;
+    margin-top: 50px;
+  }
+  .about__content{
+    margin-left: 0;
+    margin-top: 20px;
+  }
+}

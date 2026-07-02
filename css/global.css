@@ -1,0 +1,58 @@
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+body{
+  font-family: 'Raleway';
+  font-weight: 500;
+  font-size: 18px;
+  color: #2C2D35;
+}
+
+h2{
+  font-size: 40px;
+}
+
+.container{
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+  h2{
+    font-size: 30px;
+  }
+  .container{
+    max-width: 690px;
+    margin: 0 auto;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1200px) {
+  .container{
+    margin: 0 40px;
+  }
+}
+
+@media (max-width: 576px) {
+  h2{
+    font-size: 24px;
+  }
+  body{
+    font-size: 16px;
+  }
+  .container{
+    max-width: 510px;
+  }
+}
+
+@media (max-width: 330px) {
+  h2{
+    font-size: 24px;
+  }
+  .container{
+    max-width: 290px;
+  }
+}

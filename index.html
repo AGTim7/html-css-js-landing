@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/global.css">
+  <link rel="stylesheet" href="./css/header.css">
+  <link rel="stylesheet" href="./css/hero.css">
+  <link rel="stylesheet" href="./css/reset.css">
+  <link rel="stylesheet" href="./css/products.css">
+  <link rel="stylesheet" href="./css/news.css">
+  <link rel="stylesheet" href="./css/about.css">
+  <link rel="stylesheet" href="./css/footer.css">
+  <title>Верстка на чистом HTML и CSS</title>
+</head>
+<body>
+    <header>
+      <div class="container header">
+        <img src="./assets/logo.svg" alt="logo">
+        <div class="header__nav">
+          <img class="menu-icon" src="./assets/icons/menu.svg" alt="menu">
+          <nav class="menu-nav">
+            <img class="close-icon" src="./assets/icons/close.svg" alt="close">
+            <a href="#section-1">Репродукции</a>
+            <a href="#section-2">Новинки</a>
+            <a href="#section-3">О нас</a>
+          </nav>
+          <a href="#"><img src="./assets/icons/cart.svg" alt="cart"></a>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="hero container">
+        <img src="./assets/hero.png" alt="Hero Image">
+        <div class="hero__content">
+          <h1>Реплики картин от <span>Ink. House</span></h1>
+          <p>Высокое качество отрисовки на плотной бумаге или льняном холсте. Редкие произведения, доступные цены.</p>
+          <button>Продукция</button>
+        </div>
+      </section>
+      <section class="products container" id="section-1">
+          <div class="products__header">
+            <h2>Репродукции</h2>
+            <ul class="products__filters">
+              <li id="france" class="product-place product-place__active">Франция</li>
+              <li id="germany" class="product-place">Германия</li>
+              <li id="england" class="product-place">Англия</li>
+            </ul>
+          </div>
+          <div class="products__grid"></div>
+      </section>
+      <section class="news__section" id="section-2">
+        <div class="container">
+          <div class="news">
+            <div class="news__title">
+              <img src="./assets/icons/star.svg" alt="star">
+              <h2>Новая коллекция французских авторов</h2>
+            </div>
+            <div class="news__text">
+              <p>Сложно сказать, почему акционеры крупнейших компаний призывают нас к новым свершениям, которые, в свою очередь, должны быть заблокированы в рамках своих собственных рациональных ограничений. </p>
+              <p>Принимая во внимание показатели успешности, граница обучения кадров предопределяет высокую востребованность направлений прогрессивного развития.</p>
+            </div>
+            <button>Ознакомиться</button>
+          </div>
+        </div>
+      </section>
+      <section class="container about" id="section-3">
+        <img src="./assets/commandBg.png" alt="picture">
+        <div class="about__content">
+          <h2>Наша команда</h2>
+          <p>Значимость этих проблем настолько очевидна, что базовый вектор развития позволяет оценить значение экспериментов, поражающих по своей масштабности и грандиозности. Мы вынуждены отталкиваться от того, что консультация с широким активом.</p>
+          <div class="about__avatars">
+            <img src="./assets/avatars/avatar1.png" alt="avatar">
+            <img src="./assets/avatars/avatar2.jpg" alt="avatar">
+            <img src="./assets/avatars/avatar3.jpg" alt="avatar">
+          </div>
+        </div>
+      </section>
+      <footer>
+        <div class="container">
+          <div class="contacts">
+            <img src="./assets/logo.svg" alt="logo">
+            <div>
+              <a href="tel:+79995435454">+7 (999) 543-54-54</a>
+              <p>Мастерская</p>
+            </div>
+          </div>
+          <nav>
+            <a href="#section-1">Репродукции</a>
+            <a href="#section-2">Новинки</a>
+            <a href="#section-3">О нас</a>
+          </nav>
+          <div class="footer__info">
+            <p>&copy; 2023 Ink. House.</p>
+            <p>Все права защищены.</p>
+          </div>
+        </div>
+      </footer>
+    </main>
+  <script type="module" src="./js/products.js"></script>
+  <script type="module" src="./js/menu.js"></script>
+</body>
+</html>
